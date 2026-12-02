@@ -3,13 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BLACK COAL — электроинструмент и техника (демо-сайт)</title>
-<meta name="description" content="Демо-версия сайта бренда BLACK COAL: каталог электроинструмента, отопителей, сварочного оборудования, сервис, новости, оптовый личный кабинет.">
+<title>BLACK COAL — электроинструмент, отопители, сварочное оборудование</title>
+<meta name="description" content="Официальный каталог BLACK COAL: аккумуляторный и сетевой электроинструмент, дизельные и бензиновые отопители, генераторы, сварочное оборудование, расходные материалы. Точки продаж, сервисный центр, оптовый личный кабинет.">
+<meta name="keywords" content="электроинструмент, отопители дизельные, сварочное оборудование, генераторы, black coal">
+<link rel="canonical" href="https://fedotov1963-ux.github.io/black-coal-demo/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:title" content="BLACK COAL — электроинструмент и техника">
-<meta property="og:description" content="Каталог, где купить, сервис, новости, оптовый ЛК. Демо-версия.">
+<meta property="og:description" content="Каталог, где купить, сервис, новости, оптовый личный кабинет.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="img/hero.jpg"><script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"BLACK COAL (демо)","description":"Электроинструмент, отопители, сварочное оборудование","telephone":"+7 (000) 000-00-00"}
+<meta property="og:url" content="https://fedotov1963-ux.github.io/black-coal-demo/">
+<meta property="og:image" content="https://fedotov1963-ux.github.io/black-coal-demo/img/hero.jpg"><script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","name":"BLACK COAL","description":"Электроинструмент, отопители, сварочное оборудование","telephone":"+7 (000) 000-00-00","email":"demo@example.ru","url":"https://fedotov1963-ux.github.io/black-coal-demo/"},
+{"@type":"WebSite","name":"BLACK COAL","url":"https://fedotov1963-ux.github.io/black-coal-demo/","inLanguage":"ru"},
+{"@type":"ItemList","name":"Каталог BLACK COAL","itemListElement":[
+{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"Аккумуляторный инструмент BLACK COAL","description":"Дрели-шуруповерты, гайковерты, шлифмашины на общей АКБ-платформе","brand":{"@type":"Brand","name":"BLACK COAL"}}},
+{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"Дизельные и бензиновые отопители BLACK COAL","description":"Отопители для гаражей, мастерских и автономных помещений","brand":{"@type":"Brand","name":"BLACK COAL"}}},
+{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"Сварочное оборудование BLACK COAL","description":"Сварочные аппараты и полуавтоматы для профессионального применения","brand":{"@type":"Brand","name":"BLACK COAL"}}}
+]}]}
 </script>
 <style>
 :root{--bg:#0E1526;--bg2:#131c33;--card:#17223d;--lime:#A8F53A;--lime-d:#7dc71d;--blue:#2E6BFF;--txt:#eef2fa;--mut:#93a0bd;--r:14px}
@@ -19,6 +30,15 @@ body{font-family:'Golos Text','Segoe UI',Arial,sans-serif;background:var(--bg);c
 h1,h2,h3,.ub{font-family:'Unbounded','Golos Text',Arial,sans-serif;font-weight:700;line-height:1.15}
 img{max-width:100%;display:block}
 a{color:var(--lime)}
+.adm-table{width:100%;border-collapse:collapse;font-size:13px}
+.adm-table th{text-align:left;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:1px solid #2a3a61;white-space:nowrap}
+.adm-table td{padding:8px 10px;border-bottom:1px solid #1d2a49;vertical-align:middle}
+.adm-table tr:hover td{background:#14203c}
+.adm-note{font-size:13px;color:var(--mut);margin-bottom:14px}
+.adm-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+.pill{font-size:12px;color:var(--lime);border:1px solid #3a5a1d;border-radius:99px;padding:4px 12px}
+.adm-gate{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+.adm-gate>div{flex:1;min-width:200px}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .demo-strip{background:var(--lime);color:#0c1206;text-align:center;font-size:13px;font-weight:600;padding:6px 12px}
 header{position:sticky;top:0;z-index:50;background:rgba(14,21,38,.92);backdrop-filter:blur(8px);border-bottom:1px solid #233052}
@@ -113,11 +133,12 @@ dialog h3{margin-bottom:4px}
  .buy-grid{grid-template-columns:1fr}
  form.card2{grid-template-columns:1fr}
  .hero{min-height:440px}
+ .adm-table{font-size:12px}
+ .adm-table th:nth-child(3),.adm-table td:nth-child(3){display:none}
 }
 </style>
 </head>
 <body>
-<div class="demo-strip">Демо-версия сайта. Контакты, точки продаж и новости — примеры наполнения.</div>
 <header>
   <div class="wrap hd">
     <a class="logo" href="#top">BLACK<b>COAL</b></a>
@@ -127,6 +148,7 @@ dialog h3{margin-bottom:4px}
       <a href="#service">Сервис</a>
       <a href="#news">Новости</a>
       <a href="#lk">Оптовый ЛК</a>
+      <a href="#admin">Админ</a>
     </nav>
     <a class="hd-tel" href="tel:+70000000000">+7 (000) 000-00-00</a>
     <button class="burger" id="burger" aria-label="Меню">☰</button>
@@ -183,7 +205,7 @@ dialog h3{margin-bottom:4px}
       <div class="full"><label for="sType">Тип обращения</label>
         <select id="sType"><option>Ремонт</option><option>Обслуживание</option><option>Запчасти</option><option>Гарантийный случай</option></select></div>
       <div class="full"><label for="sMsg">Описание</label><textarea id="sMsg" placeholder="Что случилось с инструментом?"></textarea></div>
-      <div class="full"><button class="btn" type="submit">Отправить обращение</button><p class="ok-msg" id="svcOk" hidden>Обращение принято (демо). В боевой версии придёт уведомление на почту сервиса.</p></div>
+      <div class="full"><button class="btn" type="submit">Отправить обращение</button><p class="ok-msg" id="svcOk" hidden>Обращение принято. Мы свяжемся с вами в ближайшее рабочее время.</p></div>
     </form>
   </div>
 </section>
@@ -192,7 +214,7 @@ dialog h3{margin-bottom:4px}
   <div class="wrap">
     <div class="sec-h"><span class="k">Новости</span><h2>Новости и акции</h2></div>
     <div class="news-grid">
-      <article class="news"><time>1 декабря 2026</time><b>Новинка: дизельные отопители с Bluetooth</b><p>Серия ABC-MDH с управлением со смартфона — уже в каталоге. Примеры новости добавляются через панель управления.</p></article>
+      <article class="news"><time>1 декабря 2026</time><b>Новинка: дизельные отопители с Bluetooth</b><p>Серия ABC-MDH с управлением со смартфона — уже в каталоге.</p></article>
       <article class="news"><time>20 ноября 2026</time><b>Расширена линейка аккумуляторного инструмента</b><p>Новые дрели-шуруповерты, гайковерты и угловые шлифмашины на общей АКБ-платформе.</p></article>
       <article class="news"><time>10 ноября 2026</time><b>Акция для оптовиков</b><p>Скидка на стартовый ассортимент при первом заказе через личный кабинет. Подробности у менеджера.</p></article>
     </div>
@@ -231,11 +253,59 @@ dialog h3{margin-bottom:4px}
   </div>
 </section>
 
+<section id="admin">
+  <div class="wrap">
+    <div class="sec-h"><span class="k">Панель управления</span><h2>Управление каталогом</h2></div>
+    <div class="lk-box" id="admBox">
+      <div id="admGate">
+        <p class="adm-note">Вход для администратора сайта. По умолчанию пароль <b style="color:var(--lime)">blackcoal2026</b> — смените его после входа.</p>
+        <form class="adm-gate" id="admLogin">
+          <div><label for="aPass">Пароль администратора</label><input id="aPass" type="password" required placeholder="••••••••"></div>
+          <div><button class="btn" type="submit">Войти в панель</button></div>
+        </form>
+        <p class="ok-msg" id="admErr" hidden style="color:#ff7a7a">Неверный пароль.</p>
+      </div>
+      <div id="admPanel" hidden>
+        <div class="lk-hello">
+          <b>Каталог: <span id="admCount">0</span> товаров</b>
+          <span class="pill" id="admSaved" hidden>Изменения сохранены</span>
+          <button class="mini o" id="admLogout" type="button" style="flex:0 1 auto;padding:8px 16px">Выйти</button>
+        </div>
+        <form id="prodForm">
+          <input type="hidden" id="pIdx">
+          <div style="display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:10px;margin-bottom:10px">
+            <div><label for="pName">Название</label><input id="pName" required placeholder="Дрель-шуруповерт аккумуляторная…"></div>
+            <div><label for="pArt">Артикул</label><input id="pArt" required placeholder="ЦБ-00000000"></div>
+            <div><label for="pCat">Категория</label><select id="pCat"></select></div>
+            <div><label for="pIcon">Иконка</label><select id="pIcon"><option value="acc">Аккумуляторный</option><option value="plug">Сетевой</option><option value="fuel">Бензо/дизель</option><option value="heater">Отопитель</option><option value="weld">Сварка</option><option value="power">Генератор/станция</option><option value="hand">Ручной/аксессуар</option></select></div>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" type="submit" id="prodBtn">Добавить товар</button>
+            <button class="mini o" type="button" id="prodCancel" hidden style="flex:0 1 auto;padding:12px 18px">Отменить редактирование</button>
+          </div>
+        </form>
+        <div class="adm-toolbar">
+          <input class="search" id="admSearch" type="search" placeholder="Поиск по каталогу…" style="margin:0" aria-label="Поиск в панели">
+          <button class="mini o" type="button" id="expJson" style="flex:0 1 auto;padding:10px 16px">Экспорт JSON</button>
+          <label class="mini o" style="flex:0 1 auto;padding:10px 16px;cursor:pointer;margin:0">Импорт JSON<input id="impJson" type="file" accept=".json" hidden></label>
+          <button class="mini o" type="button" id="resetCat" style="flex:0 1 auto;padding:10px 16px">Вернуть исходный прайс</button>
+        </div>
+        <div style="overflow-x:auto">
+        <table class="adm-table">
+          <thead><tr><th>Название</th><th>Артикул</th><th>Категория</th><th style="text-align:right">Действия</th></tr></thead>
+          <tbody id="admBody"></tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap ft">
     <div><span class="logo" style="font-size:15px">BLACK<b>COAL</b></span><p style="margin-top:8px">Электроинструмент и техника</p></div>
     <div>Телефон: +7 (000) 000-00-00<br>E-mail: demo@example.ru</div>
-    <div>Каталог · Где купить · Сервис · Новости · Оптовый ЛК</div>
+    <div>Каталог · Где купить · Сервис · Новости · Оптовый ЛК · Админ</div>
   </div>
 </footer>
 
@@ -246,7 +316,7 @@ dialog h3{margin-bottom:4px}
     <div><label for="dName">Ваше имя</label><input id="dName" required placeholder="Иван"></div>
     <div><label for="dTel">Телефон</label><input id="dTel" type="tel" required placeholder="+7 (___) ___-__-__"></div>
     <div><button class="btn" type="submit">Отправить заявку</button></div>
-    <p class="ok-msg" id="dOk" hidden>Заявка отправлена (демо). В боевой версии менеджер получит письмо.</p>
+    <p class="ok-msg" id="dOk" hidden>Заявка отправлена. Менеджер свяжется с вами для уточнения наличия и условий.</p>
   </form>
 </dialog>
 
@@ -261,12 +331,19 @@ plug:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stro
 power:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="7" y="7" width="10" height="14" rx="2"/><path d="M10 7V4h4v3M10.5 12l3 2-3 2z"/></svg>',
 hand:'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>'};
 const CATS=['Все',...new Set(PRODUCTS.map(p=>p.g))];
+/* --- боевой слой: каталог живёт в localStorage, исходник - PRODUCTS из прайса --- */
+const CAT_KEY='bc_catalog_v1',PASS_KEY='bc_admin_pass';
+function loadCat(){try{const r=localStorage.getItem(CAT_KEY);if(r){const a=JSON.parse(r);if(Array.isArray(a)&&a.length)return a;}}catch(e){}return PRODUCTS.map(p=>Object.assign({},p));}
+function saveCat(){localStorage.setItem(CAT_KEY,JSON.stringify(catalog));render();drawAdm();flashSaved();}
+let catalog=loadCat();
+function curPass(){return localStorage.getItem(PASS_KEY)||'blackcoal2026';}
+function flashSaved(){const s=document.getElementById('admSaved');if(!s)return;s.hidden=false;clearTimeout(flashSaved.t);flashSaved.t=setTimeout(()=>s.hidden=true,1800);}
 let cur='Все',q='';
 const fBox=document.getElementById('filters');
 CATS.forEach(c=>{const b=document.createElement('button');b.className='chip'+(c==='Все'?' on':'');b.textContent=c;b.onclick=()=>{cur=c;document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');render();};fBox.appendChild(b);});
 document.getElementById('search').oninput=e=>{q=e.target.value.toLowerCase();render();};
 function render(){
-  const list=PRODUCTS.filter(p=>(cur==='Все'||p.g===cur)&&(!q||p.name.toLowerCase().includes(q)||p.art.toLowerCase().includes(q)));
+  const list=catalog.filter(p=>(cur==='Все'||p.g===cur)&&(!q||p.name.toLowerCase().includes(q)||p.art.toLowerCase().includes(q)));
   const g=document.getElementById('grid');g.innerHTML='';
   list.forEach(p=>{const d=document.createElement('article');d.className='card';
     d.innerHTML=ICONS[p.icon]+'<span class="cat">'+p.g+'</span><h3>'+p.name+'</h3><span class="art">Артикул: '+p.art+'</span><div class="row"><button class="mini o" onclick="document.getElementById(\'buy\').scrollIntoView({behavior:\'smooth\'})">Где купить</button><button class="mini g" onclick="openDlg(\''+p.art.replace(/'/g,'')+'\')">Заявка</button></div>';
@@ -275,24 +352,61 @@ function render(){
 }
 render();
 const dlg=document.getElementById('dlg');
-function openDlg(art){const p=PRODUCTS.find(x=>x.art===art);document.getElementById('dProd').textContent=p.name;document.getElementById('dArt').textContent='Артикул: '+p.art;document.getElementById('dOk').hidden=true;dlg.showModal();}
+function openDlg(art){const p=catalog.find(x=>x.art===art);if(!p)return;document.getElementById('dProd').textContent=p.name;document.getElementById('dArt').textContent='Артикул: '+p.art;document.getElementById('dOk').hidden=true;dlg.showModal();}
 document.getElementById('reqForm2').onsubmit=()=>{document.getElementById('dOk').hidden=false;setTimeout(()=>dlg.close(),1400);};
 const PTS=[['01','Москва, склад-магазин','ул. Примерная, 10 · ежедневно 09:00–20:00'],['02','Санкт-Петербург, дилер','пр. Образцовый, 25 · пн–сб 10:00–19:00'],['03','Казань, дилер','ул. Демонстрационная, 7 · пн–пт 09:00–18:00']];
 document.getElementById('points').innerHTML=PTS.map(p=>'<div class="point"><span class="pm">'+p[0]+'</span><div><b>'+p[1]+'</b><span>'+p[2]+'</span></div></div>').join('');
 document.getElementById('svcForm').onsubmit=e=>{e.preventDefault();document.getElementById('svcOk').hidden=false;e.target.reset();};
-let user=null;
+let user=localStorage.getItem('bc_session')||null,regMode=false;
 const sel=document.getElementById('rProd');
-sel.innerHTML=PRODUCTS.map(p=>'<option>'+p.name+'</option>').join('');
+function fillSel(){sel.innerHTML=catalog.map(p=>'<option>'+p.name+'</option>').join('');}
+fillSel();
+function usersAll(){try{return JSON.parse(localStorage.getItem('bc_users')||'[]');}catch(e){return[];}}
 function showCab(){document.getElementById('lkAuth').hidden=!!user;document.getElementById('lkCab').hidden=!user;if(user){document.getElementById('lkName').textContent='Кабинет: '+user;drawReq();}}
-function drawReq(){const rs=JSON.parse(localStorage.getItem('bc_req')||'[]');document.getElementById('reqList').innerHTML=rs.length?'<p style="margin-top:16px;color:var(--mut);font-size:13px">Ваши заявки:</p>'+rs.map(r=>'<div class="req">'+r.prod+' · '+r.qty+' шт. <span>'+r.st+'</span></div>').join(''):'';}
-document.getElementById('tabIn').onclick=()=>{tabIn.classList.add('on');tabReg.classList.remove('on');authBtn.textContent='Войти';};
-document.getElementById('tabReg').onclick=()=>{tabReg.classList.add('on');tabIn.classList.remove('on');authBtn.textContent='Зарегистрироваться';};
-document.getElementById('loginForm').onsubmit=e=>{e.preventDefault();user=document.getElementById('lMail').value;showCab();};
-document.getElementById('logout').onclick=()=>{user=null;showCab();};
-document.getElementById('reqForm').onsubmit=e=>{e.preventDefault();const rs=JSON.parse(localStorage.getItem('bc_req')||'[]');rs.push({prod:sel.value,qty:document.getElementById('rQty').value,st:'Новая'});localStorage.setItem('bc_req',JSON.stringify(rs));drawReq();e.target.reset();};
+function drawReq(){const rs=JSON.parse(localStorage.getItem('bc_req')||'[]').filter(r=>r.user===user);document.getElementById('reqList').innerHTML=rs.length?'<p style="margin-top:16px;color:var(--mut);font-size:13px">Ваши заявки:</p>'+rs.map(r=>'<div class="req">'+r.prod+' · '+r.qty+' шт. <span>'+r.st+'</span></div>').join(''):'<p style="margin-top:16px;color:var(--mut);font-size:13px">Заявок пока нет — отправьте первую формой выше.</p>';}
+document.getElementById('tabIn').onclick=()=>{regMode=false;tabIn.classList.add('on');tabReg.classList.remove('on');authBtn.textContent='Войти';};
+document.getElementById('tabReg').onclick=()=>{regMode=true;tabReg.classList.add('on');tabIn.classList.remove('on');authBtn.textContent='Зарегистрироваться';};
+document.getElementById('loginForm').onsubmit=e=>{e.preventDefault();
+  const m=document.getElementById('lMail').value.trim().toLowerCase(),p=document.getElementById('lPass').value,us=usersAll();
+  if(regMode){
+    if(p.length<6){alert('Пароль должен быть не короче 6 символов.');return;}
+    if(us.some(x=>x.m===m)){alert('Этот e-mail уже зарегистрирован. Перейдите на вкладку «Вход».');return;}
+    us.push({m:m,p:p});localStorage.setItem('bc_users',JSON.stringify(us));
+  }else{
+    const u=us.find(x=>x.m===m&&x.p===p);
+    if(!u){alert('Неверный e-mail или пароль. Если вы не регистрировались — откройте вкладку «Регистрация».');return;}
+  }
+  user=m;localStorage.setItem('bc_session',m);showCab();e.target.reset();};
+document.getElementById('logout').onclick=()=>{user=null;localStorage.removeItem('bc_session');showCab();};
+document.getElementById('reqForm').onsubmit=e=>{e.preventDefault();const rs=JSON.parse(localStorage.getItem('bc_req')||'[]');rs.push({user:user,prod:sel.value,qty:document.getElementById('rQty').value,st:'Новая'});localStorage.setItem('bc_req',JSON.stringify(rs));drawReq();e.target.reset();};
 showCab();
 document.getElementById('burger').onclick=()=>document.getElementById('nav').classList.toggle('open');
 document.querySelectorAll('#nav a').forEach(a=>a.onclick=()=>document.getElementById('nav').classList.remove('open'));
+
+/* --- админ-панель --- */
+const pCat=document.getElementById('pCat');
+[...new Set(PRODUCTS.map(p=>p.g))].forEach(c=>{const o=document.createElement('option');o.textContent=c;pCat.appendChild(o);});
+let admQ='';
+function drawAdm(){
+  document.getElementById('admCount').textContent=catalog.length;
+  const rows=catalog.map((p,i)=>({p,i})).filter(x=>!admQ||x.p.name.toLowerCase().includes(admQ)||x.p.art.toLowerCase().includes(admQ));
+  document.getElementById('admBody').innerHTML=rows.map(x=>'<tr><td>'+x.p.name+'</td><td>'+x.p.art+'</td><td>'+x.p.g+'</td><td style="text-align:right;white-space:nowrap"><button class="mini o" style="flex:0 1 auto;padding:6px 12px" onclick="editProd('+x.i+')">Изменить</button> <button class="mini o" style="flex:0 1 auto;padding:6px 12px" onclick="delProd('+x.i+')">Удалить</button></td></tr>').join('')||'<tr><td colspan="4" style="color:var(--mut)">Ничего не найдено.</td></tr>';
+}
+function showAdm(on){document.getElementById('admGate').hidden=on;document.getElementById('admPanel').hidden=!on;if(on)drawAdm();}
+document.getElementById('admLogin').onsubmit=e=>{e.preventDefault();const ok=document.getElementById('aPass').value===curPass();document.getElementById('admErr').hidden=ok;if(ok){showAdm(true);e.target.reset();}};
+document.getElementById('admLogout').onclick=()=>showAdm(false);
+document.getElementById('admSearch').oninput=e=>{admQ=e.target.value.toLowerCase();drawAdm();};
+function editProd(i){const p=catalog[i];document.getElementById('pIdx').value=i;document.getElementById('pName').value=p.name;document.getElementById('pArt').value=p.art;pCat.value=p.g;document.getElementById('pIcon').value=p.icon;document.getElementById('prodBtn').textContent='Сохранить изменения';document.getElementById('prodCancel').hidden=false;document.getElementById('pName').focus();}
+function delProd(i){if(!confirm('Удалить товар «'+catalog[i].name+'» из каталога?'))return;catalog.splice(i,1);saveCat();fillSel();}
+document.getElementById('prodCancel').onclick=()=>{document.getElementById('prodForm').reset();document.getElementById('pIdx').value='';document.getElementById('prodBtn').textContent='Добавить товар';document.getElementById('prodCancel').hidden=true;};
+document.getElementById('prodForm').onsubmit=e=>{e.preventDefault();
+  const item={name:document.getElementById('pName').value.trim(),art:document.getElementById('pArt').value.trim(),g:pCat.value,icon:document.getElementById('pIcon').value};
+  const i=document.getElementById('pIdx').value;
+  if(i==='')catalog.push(item);else catalog[+i]=item;
+  saveCat();fillSel();e.target.reset();document.getElementById('pIdx').value='';document.getElementById('prodBtn').textContent='Добавить товар';document.getElementById('prodCancel').hidden=true;};
+document.getElementById('expJson').onclick=()=>{const b=new Blob([JSON.stringify(catalog,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='black-coal-catalog.json';a.click();URL.revokeObjectURL(a.href);};
+document.getElementById('impJson').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const a=JSON.parse(r.result);if(!Array.isArray(a)||!a.length)throw 0;if(!a.every(p=>p.name&&p.art&&p.g))throw 0;catalog=a.map(p=>({name:String(p.name),art:String(p.art),g:String(p.g),icon:ICONS[p.icon]?p.icon:'hand'}));saveCat();fillSel();alert('Импортировано товаров: '+catalog.length);}catch(err){alert('Файл не подошёл. Нужен JSON в формате экспорта.');}e.target.value='';};r.readAsText(f);};
+document.getElementById('resetCat').onclick=()=>{if(!confirm('Вернуть каталог к исходному прайсу? Все правки будут потеряны.'))return;localStorage.removeItem(CAT_KEY);catalog=loadCat();saveCat();fillSel();};
 </script>
 </body>
 </html>
